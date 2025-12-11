@@ -1,0 +1,22 @@
+﻿@page "/profile"
+
+@code {
+    private string photoPath = "images/gojo.jpg";
+    private string studentName = "Gojo";
+    private string courseName = ".NET MAUI Hybrid Training";
+    private string batchYear = "2025";
+}
+
+<div style="text-align: center; padding: 20px; font-family: Arial, sans-serif;">
+    <img src="@photoPath" alt="Student Photo" style="width: 200px; height: 200px; border-radius: 50%; margin-bottom: 20px; object-fit: cover;" />
+
+    <h2 style="color: #0B3041; margin: 10px 0;">@studentName</h2>
+
+    <p style="font-size: 18px; margin: 5px 0;">
+        <strong>Course:</strong> @courseName
+    </p>
+
+    <p style="font-size: 18px; margin: 5px 0;">
+        <strong>Batch Year:</strong> @batchYear
+    </p>
+</div>
